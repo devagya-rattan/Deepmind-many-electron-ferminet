@@ -1,0 +1,18 @@
+absl-py
+attrs
+chex
+h5py
+jax
+jaxlib
+ml-collections
+optax
+numpy
+pandas
+pyscf
+pyblock
+scipy
+typing_extensions
+
+# Git-based dependencies
+folx @ git+https://github.com/microsoft/folx
+kfac_jax @ git+https://github.com/deepmind/kfac-jax

@@ -1,4 +1,4 @@
-from configs import base_config
+from configs import base_config, train
 from utils import system
 
 def get_config():
@@ -11,5 +11,6 @@ def get_config():
     cfg.batch_size = 256
     cfg.pretrain.iterations = 100
     print(cfg)
+    train.train(cfg)
 
 get_config()
